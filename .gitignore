@@ -1,0 +1,41 @@
+# 编译输出
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.exp
+*.log
+
+# Visual Studio 文件
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.user
+*.suo
+*.ipch
+*.cache
+*.tlog
+*.idb
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*.~*
+
+# 其他
+.DS_Store
+Thumbs.db
+*.vcxproj.user
+*.aps
+*.ncb
+
+# 生成目录
+Debug/
+Release/
+x64/
+ipch/
+out/
+build/
